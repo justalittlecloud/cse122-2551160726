@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: Arial, sans-serif;
+  background: #f2f6fa;
+  color: #222222;
+}
+
+.bai-viet {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 28px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.bai-viet h1 {
+  margin: 0;
+  font-size: 26px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #1565C0;
+  line-height: 1.25;
+}
+
+.bai-viet h1 span {
+  display: block;
+  font-size: 0.7em;
+  margin-top: 4px;
+}
+
+.anhbanner {
+  display: block;
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+
+.bai-viet p {
+  margin: 0 0 14px;
+  text-align: justify;
+  line-height: 1.75;
+}
+
+.bai-viet p::first-letter {
+  float: left;
+  padding: 0.1rem 0.35rem 0 0;
+  color: #C62828;
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 0.85;
+}
+
+.tieu-de-phu {
+  margin: 16px 0;
+  padding: 10px 16px;
+  background: #1565C0;
+  color: #ffffff;
+  text-align: right;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+@media (max-width: 600px) {
+  .bai-viet {
+    padding: 20px 16px;
+  }
+
+  .bai-viet h1 {
+    font-size: 22px;
+  }
+
+  .anhbanner {
+    max-height: 210px;
+  }
+
+  .tieu-de-phu {
+    text-align: center;
+  }
+}
