@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #e5e7eb;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.maytinh {
+  width: 320px;
+  background-color: #111827;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.manhinh {
+  background-color: #022c22;
+  color: #4ade80;
+  font-family: "Courier New", monospace;
+  text-align: right;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  min-height: 86px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  word-break: break-all;
+}
+
+.phep-tinh {
+  font-size: 15px;
+  min-height: 20px;
+  opacity: 0.85;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.luoiphim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+button {
+  height: 48px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.so {
+  background-color: #25313f;
+}
+
+.op {
+  background-color: #0d6efd;
+}
+
+.xoa {
+  background-color: #dc2626;
+}
+
+.bang {
+  background-color: #16a34a;
+  grid-column: span 4;
+}
+
+.rong {
+  grid-column: span 2;
+}
