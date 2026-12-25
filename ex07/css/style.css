@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #F4EFEA;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  padding: 36px 16px;
+}
+
+.promo-box {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.main-banner {
+  background-color: #C8102E;
+  color: #FFFFFF;
+  padding: 14px;
+  text-align: center;
+}
+
+.main-banner h1 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.sub-banner {
+  background-color: #FBE3E8;
+  color: #C8102E;
+  font-weight: 700;
+  padding: 7px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  gap: 22px;
+  padding: 24px;
+  align-items: start;
+}
+
+.divider {
+  background-color: #E0E0E0;
+  width: 1px;
+  height: 100%;
+}
+
+.product-img {
+  width: 180px;
+  float: right;
+  margin: 0 0 10px 16px;
+  display: block;
+}
+
+h2 {
+  color: #C8102E;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 14px;
+  line-height: 1.55;
+  margin-bottom: 16px;
+}
+
+ul {
+  padding-left: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+li {
+  margin-bottom: 8px;
+}
