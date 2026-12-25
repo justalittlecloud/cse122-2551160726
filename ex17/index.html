@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <form class="thedk" id="form-dang-ky" novalidate>
+    <h1>Đăng ký tài khoản</h1>
+
+    <div class="nhom-o">
+      <label for="fullname">Họ và tên</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Nguyễn Văn An">
+      <div class="tb" id="tb-fullname"></div>
+    </div>
+
+    <div class="nhom-o">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn">
+      <div class="tb" id="tb-email"></div>
+    </div>
+
+    <div class="nhom-o">
+      <label for="password">Mật khẩu</label>
+      <input type="password" id="password" name="password" placeholder="Tối thiểu 6 ký tự">
+      <div class="tb" id="tb-password"></div>
+    </div>
+
+    <div class="nhom-o">
+      <label for="confirm-password">Xác nhận mật khẩu</label>
+      <input type="password" id="confirm-password" name="confirm-password" placeholder="Nhập lại mật khẩu">
+      <div class="tb" id="tb-confirm-password"></div>
+    </div>
+
+    <button type="submit">Đăng ký</button>
+    <div class="tb-tong" id="tb-tong"></div>
+  </form>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
