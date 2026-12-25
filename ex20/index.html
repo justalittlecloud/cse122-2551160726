@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm hiệu ứng ảnh CSS3 &amp; SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg class="svg-filters" width="0" height="0" aria-hidden="true">
+    <defs>
+      <filter id="song">
+        <feTurbulence
+          type="turbulence"
+          baseFrequency="0.015 0.04"
+          numOctaves="2"
+          result="turbulence"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="turbulence"
+          scale="12"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+    </defs>
+  </svg>
+
+  <main class="lab-wrap">
+    <section class="khung-anh">
+      <img
+        id="preview-img"
+        class="fx-gray"
+        src="images/hoahong.gif"
+        alt="Hoa hồng"
+      >
+      <p class="caption-gold">Special For You</p>
+    </section>
+
+    <nav class="thanh-nut" id="effect-buttons" aria-label="Bảng chọn hiệu ứng ảnh">
+      <button type="button" class="btn-fx active" data-effect="gray">Gray</button>
+      <button type="button" class="btn-fx" data-effect="xray">Xray</button>
+      <button type="button" class="btn-fx" data-effect="invert">Invert</button>
+      <button type="button" class="btn-fx" data-effect="flip-h">Flip H</button>
+      <button type="button" class="btn-fx" data-effect="flip-v">FlipV</button>
+      <button type="button" class="btn-fx" data-effect="glow">Glow</button>
+      <button type="button" class="btn-fx" data-effect="shadow">Shadow</button>
+      <button type="button" class="btn-fx" data-effect="bold-shadow">Bold Shadow</button>
+      <button type="button" class="btn-fx" data-effect="drop-shadow">DropShadow</button>
+      <button type="button" class="btn-fx" data-effect="blur">Blur</button>
+      <button type="button" class="btn-fx" data-effect="wave">Wave</button>
+      <button type="button" class="btn-fx" data-effect="mask">Mask</button>
+      <button type="button" class="btn-fx" data-effect="alpha">Alpha</button>
+    </nav>
+  </main>
+
+  <script>
+    const previewImg = document.getElementById("preview-img");
+    const buttons = document.querySelectorAll("#effect-buttons .btn-fx");
+
+    const effectClasses = [
+      "fx-gray",
+      "fx-xray",
+      "fx-invert",
+      "fx-flip-h",
+      "fx-flip-v",
+      "fx-glow",
+      "fx-shadow",
+      "fx-bold-shadow",
+      "fx-drop-shadow",
+      "fx-blur",
+      "fx-wave",
+      "fx-mask",
+      "fx-alpha"
+    ];
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const effect = btn.dataset.effect;
+
+        buttons.forEach((item) => item.classList.remove("active"));
+        btn.classList.add("active");
+
+        previewImg.classList.remove(...effectClasses);
+        previewImg.classList.add(`fx-${effect}`);
+      });
+    });
+  </script>
+</body>
+</html>
