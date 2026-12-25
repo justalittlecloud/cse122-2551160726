@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ với chúng tôi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <article class="form-card">
+    <header class="form-header">
+      <h1>Liên hệ với chúng tôi</h1>
+      <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
+    </header>
+
+    <form class="contact-form" action="#" method="post">
+      <div class="row-2col">
+        <div class="field">
+          <label for="fullname">Họ và tên</label>
+          <input id="fullname" name="fullname" type="text" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+      </div>
+
+      <div class="row-2col">
+        <div class="field">
+          <label for="phone">Số điện thoại</label>
+          <input id="phone" name="phone" type="tel">
+        </div>
+
+        <div class="field">
+          <label for="topic">Chủ đề</label>
+          <select id="topic" name="topic">
+            <option value="course">Hỏi về khoá học</option>
+            <option value="support">Hỗ trợ kỹ thuật</option>
+            <option value="other">Khác</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="message">Nội dung</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+      </div>
+
+      <div class="checkbox-row">
+        <input id="agree" name="agree" type="checkbox">
+        <label for="agree">Tôi đồng ý nhận email phản hồi.</label>
+      </div>
+
+      <div class="actions">
+        <button class="btn-submit" type="submit">Gửi liên hệ</button>
+        <button class="btn-reset" type="reset">Nhập lại</button>
+      </div>
+    </form>
+  </article>
+</body>
+</html>
