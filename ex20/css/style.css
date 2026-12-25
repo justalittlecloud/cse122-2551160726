@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #111518;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 16px;
+}
+
+.svg-filters {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.lab-wrap {
+  width: 820px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.khung-anh {
+  width: 100%;
+  background-color: #1c2226;
+  border-radius: 12px;
+  padding: 32px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+.khung-anh img {
+  max-width: 100%;
+  max-height: 320px;
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  transition: filter 0.3s ease, transform 0.3s ease, opacity 0.3s ease;
+}
+
+.caption-gold {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #b8860b, #ffd700, #fff3a1, #daa520);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.thanh-nut {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-fx {
+  background-color: #263038;
+  color: #e2e8f0;
+  border: 1px solid #3b4a54;
+  border-radius: 8px;
+  padding: 9px 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-fx:hover {
+  background-color: #33414c;
+}
+
+.btn-fx.active {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: #ffffff;
+}
+
+/* 13 hiệu ứng ảnh CSS3 & SVG Filter */
+.fx-gray {
+  filter: grayscale(1);
+  transform: none;
+  opacity: 1;
+}
+
+.fx-xray {
+  filter: invert(1) grayscale(1);
+  transform: none;
+  opacity: 1;
+}
+
+.fx-invert {
+  filter: invert(1);
+  transform: none;
+  opacity: 1;
+}
+
+.fx-flip-h {
+  filter: none;
+  transform: scaleX(-1);
+  opacity: 1;
+}
+
+.fx-flip-v {
+  filter: none;
+  transform: scaleY(-1);
+  opacity: 1;
+}
+
+.fx-glow {
+  filter: drop-shadow(0 0 14px #ffd700);
+  transform: none;
+  opacity: 1;
+}
+
+.fx-shadow {
+  filter: drop-shadow(6px 8px 10px rgba(0, 0, 0, 0.65));
+  transform: none;
+  opacity: 1;
+}
+
+.fx-bold-shadow {
+  filter: drop-shadow(10px 10px 0 rgba(0, 0, 0, 0.92));
+  transform: none;
+  opacity: 1;
+}
+
+.fx-drop-shadow {
+  filter: drop-shadow(18px 22px 16px rgba(0, 0, 0, 0.78));
+  transform: none;
+  opacity: 1;
+}
+
+.fx-blur {
+  filter: blur(3px);
+  transform: none;
+  opacity: 1;
+}
+
+.fx-wave {
+  filter: url(#song);
+  transform: skewX(6deg);
+  opacity: 1;
+}
+
+.fx-mask {
+  filter: contrast(1.8) brightness(0.85);
+  transform: none;
+  opacity: 1;
+}
+
+.fx-alpha {
+  filter: none;
+  transform: none;
+  opacity: 0.4;
+}
