@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 22 - Chuyển đổi giao diện Sáng / Tối</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="trang">
+        <header class="thanh-dau">
+            <h1>Chế độ Tối / Sáng</h1>
+            <button
+                type="button"
+                class="cong-gat"
+                id="nut-gat"
+                role="switch"
+                aria-checked="false"
+                aria-label="Chuyển đổi chế độ Sáng hoặc Tối">
+            </button>
+        </header>
+
+        <main class="luoi-the">
+            <article class="the">
+                <h2>Biến CSS (Custom Properties)</h2>
+                <p>
+                    Bảng màu ngữ nghĩa được khai báo tập trung trong <code>:root</code> cho chế độ Sáng
+                    và ghi đè trong <code>body.toi</code> cho chế độ Tối. Các thành phần chỉ gọi
+                    <code>var(--nen)</code>, <code>var(--chu)</code>, <code>var(--the)</code>,
+                    <code>var(--vien)</code> và <code>var(--nhan)</code>.
+                </p>
+            </article>
+
+            <article class="the">
+                <h2>Chuyển đổi bằng JavaScript</h2>
+                <p>
+                    Khi bấm nút gạt, JavaScript bật/tắt lớp <code>toi</code> trên <code>&lt;body&gt;</code>,
+                    đồng bộ thuộc tính <code>aria-checked</code> và cập nhật dòng trạng thái ở cuối trang.
+                </p>
+            </article>
+
+            <article class="the">
+                <h2>Chuyển màu mượt</h2>
+                <p>
+                    Thuộc tính <code>transition</code> áp dụng cho nền, chữ, viền và vị trí chấm tròn
+                    giúp giao diện đổi tông nhẹ nhàng thay vì giật cục.
+                </p>
+            </article>
+        </main>
+
+        <footer class="chan-trang">
+            <p id="trang-thai">Trạng thái hiện tại: Chế độ Sáng</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
